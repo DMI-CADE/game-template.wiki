@@ -2,6 +2,10 @@
 
 Working video format: webm, VP8 codec, Vorbis audio codec
 
+#### Why this format?
+
+This is the only format we got Unity to load and display from the filesystem during runtime.
+
 # Example: Convert mp4 to .webm
 
 ## Install `ffmpeg`
