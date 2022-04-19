@@ -1,5 +1,6 @@
 
-![keymappings-visual](https://user-images.githubusercontent.com/43704691/164089716-beaa1b8b-2061-4db5-af6b-22f9b16ec52f.jpg)
+![keymappings-visual](https://user-images.githubusercontent.com/43704691/164091979-716a03a4-9953-43c9-adf7-71561710b010.jpg)
+
 
 (Read like: "Pressing the Player 1 Stick _up_ will cause the keyboard keystroke `w`.")
 
