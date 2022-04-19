@@ -1,7 +1,9 @@
 
 ![keymappings-visual](https://user-images.githubusercontent.com/43704691/164091979-716a03a4-9953-43c9-adf7-71561710b010.jpg)
 
+<sub>(Prompts by Nicolae (Xelu) Berbece https://thoseawesomeguys.com/prompts/)</sub>
 
+## Key Mapping Table
 (Read like: "Pressing the Player 1 Stick _up_ will cause the keyboard keystroke `w`.")
 
 Button | Key Mapping
